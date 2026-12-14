@@ -48,18 +48,12 @@
 
 **Код программы**
 
-# Лабораторная работа №2. Моделирование позиционирования шагового двигателя
-  
-
-  
+```python
 FAST_STEP = 0.1   # время быстрого шага, с (10 шагов в секунду)
   
 SLOW_STEP = 0.2   # время медленного шага, с (5 шагов в секунду)
   
 SLOW_ZONE = 10    # при остатке меньше SLOW_ZONE шагов двигатель замедляется
-  
-
-  
 
   
 def stepper_positioning(target_steps):
@@ -69,8 +63,6 @@ def stepper_positioning(target_steps):
     steps = 0
   
     total_time = 0.0
-  
-
   
     while steps < target_steps:
   
@@ -86,14 +78,10 @@ def stepper_positioning(target_steps):
   
         steps += 1
   
-
-  
     return total_time, steps
-  
 
-  
 
-  
+
 def main():
   
     print("=" * 46)
@@ -101,8 +89,6 @@ def main():
     print("МОДЕЛИРОВАНИЕ ШАГОВОГО ДВИГАТЕЛЯ".center(46))
   
     print("=" * 46)
-  
-
   
     while True:
   
@@ -124,7 +110,6 @@ def main():
   
         break
   
-
   
     time_sec, steps_done = stepper_positioning(target)
   
@@ -156,7 +141,7 @@ if __name__ == "__main__":
   
     main()
 
-
+```
 
 **Ход работы и объяснение кода**
 
